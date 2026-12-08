@@ -1,0 +1,20 @@
+{
+  "name": "verifyid_sdk_python",
+  "package": "verifyid-sdk-python",
+  "version": "1.0.0",
+  "title": "مكتبة verifyid_sdk_python — مكتبة verifyid للغة APL للغة APL",
+  "description": "مكتبة verifyid للغة APL. كلمات عربية للغة APL تلف حزمة verifyid.",
+  "entry": "verifyid_sdk_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "verifyid-sdk-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "verifyid_sdk_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-verifyid_sdk_python"
+}
